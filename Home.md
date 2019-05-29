@@ -1,1 +1,1 @@
-Welcome to the huijh wiki!
+연구 기록을 일자별로 정리하였습니다.
